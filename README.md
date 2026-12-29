@@ -1,40 +1,51 @@
 # William Earl Lemon
 
-Fort Monroe, VA · [LinkedIn](https://www.linkedin.com/in/ashes2echoes) · ashes2echoes.platform@gmail.com
+**Enterprise Customer Success & Strategic Accounts · Technical Program Delivery · AI Evaluation & Governance**
 
-I build and document practical AI evaluation and automation-governance workflows: systems of review that score model outputs against defined criteria, preserve evidence, track versions, and separate analysis from action.
+Fort Monroe, VA · [admin@ashes2echoes.com](mailto:admin@ashes2echoes.com) · [LinkedIn](https://www.linkedin.com/in/ashes2echoes) · [GitHub](https://github.com/Barefootservants2) · [ashes2echoes.com](https://ashes2echoes.com) · [Resume](https://ashes2echoes.com/resume.html)
 
-A hundred-plus production workflows, a defect registry I keep against my own platform, and a rule that nothing is called fixed without a live test in the same session.
+## Professional summary
 
-Before this: forty years in defense shipbuilding and enterprise software. Pipefitter at Newport News in 1983, engagement manager at Siemens in 2025. Mostly the assignments nobody wanted — failing programs, troubled accounts, loose ends closed after everyone else went home. That's still the part I like.
+I am an enterprise customer success and technical program leader with 14+ years at Siemens (2010–2015, 2017–2025) and 40+ years across defense shipbuilding, aerospace, and enterprise software. I have owned strategic executive relationships, services lifecycle operations, SOW/contract governance, and multi-site adoption across complex, matrixed organizations ($20M–$45M portfolios), including Newport News Shipbuilding (HII), Raytheon (RTX), Pratt & Whitney, Collins Aerospace, Boeing Defense, NAVAIR, and U.S. Army.
 
----
+I led Siemens customer success and services engagements and stood up HII-TSD's first internal PLM/SLM services practice while managing Siemens as the vendor.
 
-## What I do now
+## Current role
 
-**Principal & Technical Program Leader, AI Evaluation and Automation Governance — Ashes2Echoes LLC**
-*Incorporated April 2025. Current work focuses on AI evaluation, automation governance, source-tracked documentation, workflow containment, and practical review systems for human-approved automation.*
+**Principal & Program Leader, AI Evaluation & Automation Governance — Ashes2Echoes LLC (A2E)**  
+Oct 2025 – Present · Fort Monroe, VA
 
-- Build and document AI evaluation workflows that compare model outputs against defined criteria, source evidence, and review gates.
-- Maintain version-controlled documentation for prompts, procedures, rebuild decisions, and operating assumptions.
-- Design human-in-the-loop controls so analysis, recommendations, and actions remain separated until explicitly approved.
-- Use GitHub, Supabase, automation tools, and AI assistants to test practical governance patterns for repeatable work.
-- Preserve defects, limitations, and unresolved questions instead of treating fluent AI output as proof.
+- Lead Grok Bot multi-agent orchestration and build daily with AI agents, skills, and tooling across multiple models (including Claude), directing role-separated workflows with human approval at consequential boundaries.
+- Run Perplexity red-team reviews and a 10-scenario red-team suite with structured failure-class analysis to surface policy gaps, contradictions, and edge cases before workflows advance.
+- Built reusable prompt templates and FORGE, a repeatable review framework defining evidence cards, output contracts, and written acceptance rubrics for daily prompt and model-output evaluation against primary sources.
+- Designing coded governance and enforcement controls in a self-built environment (being built; not fielded or deployed), including deny-by-default action checkpoints, fail-closed acceptance checks, spending caps, and evidence-backed audit trails. Azure is the planned home for the enforcement layer.
+- Build Python automation, governance specifications, SOWs, technical white papers, and workflow runbooks using GitHub, Supabase/PostgreSQL, MCP services, and n8n.
 
----
+## Career
 
-## Background
+- **Oct 2025 – Present** · Ashes2Echoes LLC (A2E) — Principal & Program Leader, AI Evaluation & Automation Governance
+- **Jan 2021 – Oct 2025** · Siemens Digital Industries Software — Engagement Manager, Services & Customer Success
+- **2017 – 2021** · Siemens Government Technologies (SGT) — Program Manager & Resource Manager
+- **2015 – 2017** · HII Technical Solutions (HII-TSD / AMSEC LLC) — Program Manager & Resource Manager
+- **2010 – 2015** · Siemens PLM Software — Program Manager · Project Manager · Systems Engineer · Resource Manager
+- **2006 – 2010** · Hexagon (Intergraph, PPM) — Systems Engineer & Global S3D Certification Lead
+- **1999 – 2006** · Integrated Computer Technology, Inc. (ICT) — Engineer, Technical Writer & Site PM
+- **1998 – 1999** · Boeing via Volt — 767-400ER Liaison Manufacturing Engineer; Lead Designer/Checker
+- **1983 – 1998** · Newport News Shipbuilding — Pipefitter; Marine Designer; SSN 688-class 3D Model Compositor / Task Coordinator
 
-Siemens DISW (engagement management, services) · Siemens Government Technologies (U.S. Army / NAVAIR / NCMS programs) · HII Technical Solutions/AMSEC (built the PLM practice) · Hexagon/Intergraph (global S3D certification lead) · ICT (defense CAD/PLM consulting) · Boeing (767-400ER liaison engineering) · Newport News Shipbuilding (marine design, SSN 688 and carrier programs).
+At Siemens Government Technologies (2019–2020), I led services strategy and standup for the Bradley Fighting Vehicle replacement using SaaS/TaaS in a NIST-compliant AWS GovCloud Digital Proving Ground with NCMS.
 
-Domains: mechanical, marine, and structural engineering · CAD/3D · PLM (Teamcenter/NX, SmartMarine3D) · defense acquisition · contracts/sub-contracts and procurement.
+## Education and credentials
 
----
+- A.A.S., Drafting & Design — Thomas Nelson Community College, Hampton, VA (1989)
+- Newport News Shipbuilding Pipefitter School (1983)
+- Claude Trusted Tester
+- IBM Agentic AI Professional Certificate (in progress, 2026)
 
-## Open to
+## Honors
 
-Contributor-level research and analysis work — digging into data, writing up what I found, checking my own work before anyone else has to.
-
-Anthropic Trusted Tester · Anthropic Architect Certification (in progress, 2026)
+- Siemens Sales Golden Circle Award (first services recipient, 2020)
+- Siemens Top Services Award (2012, 2013, 2014, 2015)
+- HII-TSD Management Award (2017)
 
 *Working repositories are private.*
